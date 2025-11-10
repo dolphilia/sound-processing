@@ -1,0 +1,17 @@
+# Core numerical computing
+numpy>=1.24.0
+
+# Scientific computing and signal processing
+scipy>=1.10.0
+
+# Audio analysis and music information retrieval
+librosa>=0.10.0
+
+# Audio file I/O
+soundfile>=0.12.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Audio manipulation
+pydub>=0.25.0
